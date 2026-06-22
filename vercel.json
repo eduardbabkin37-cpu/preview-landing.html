@@ -1,0 +1,7 @@
+{
+  "version": 2,
+  "name": "portfolio-landing",
+  "builds": [
+    { "src": "index.html", "use": "@vercel/static" }
+  ]
+}
